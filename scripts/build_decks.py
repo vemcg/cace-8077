@@ -111,7 +111,7 @@ SESSION_OVERLAYS = {
     4: "rgba(205, 213, 224, 0.7)",  # cool steel-blue, matches the high-altitude drama
 }
 
-COURSE_TITLE = "What Will You Create Using AI? (8077)"
+COURSE_TITLE = "What Will You Create Using AI? (CACE 8077)"
 PRESENTER_NAME = "Vern McGeorge"
 PRESENTER_EMAIL = "VernMcGeorge@gmail.com"
 PRESENTER_PHONE = "408-256-1849"
@@ -665,7 +665,7 @@ def build_deck_html(session_num, topic, content_slides, background, uses_flashca
         </div>
         <div class="follow-along-block">
           <p class="follow-along-url">Follow along: {slide_url}</p>
-          <p class="fullscreen-hint">Press F to toggle full screen</p>
+          <p class="fullscreen-hint">Press F to enter full screen, press Esc to exit full screen</p>
         </div>"""
 
     sections = [render_section(background, title_slide_inner, extra_class="title-slide")]

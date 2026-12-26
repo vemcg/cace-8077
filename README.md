@@ -4,7 +4,7 @@ Title: Vibe Coding: It’s a Blast!
 
 Description: Create software from nothing and discover how much fun programming can be. With AI handling almost all of the tedious work, you can focus on ideas, creativity, and making things that actually work. In this class, you’ll build useful projects, experiment freely, and have a great time coding.
 
-# What Will You Create Using AI? (8077)
+# What Will You Create Using AI? (CACE 8077)
 
 Course template repo for a 7-session class. Each session has its own [reveal.js](https://revealjs.com/) slide deck, written in Markdown and compiled to HTML.
 
