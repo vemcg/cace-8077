@@ -5,7 +5,7 @@ handled entirely by the white overlay in assets/css/style.css
 
 Usage:
     python scripts/process_backgrounds.py                 # all images
-    python scripts/process_backgrounds.py wright-flyer     # just one
+    python scripts/process_backgrounds.py 01-wright-flyer  # just one
 """
 
 import os
@@ -28,16 +28,19 @@ CANVAS_W, CANVAS_H = 1600, 900
 # a subject pinned right at one edge leaves no room for on-slide UI (the
 # follow-along URL, the slide-dots) to sit near that edge without overlapping it.
 IMAGES = {
-    "wright-flyer": "crop",
-    "spirit-of-st-louis": "crop",
+    "01-wright-flyer": "crop",
+    "02-spirit-of-st-louis": "crop",
     "curtiss-jenny": "crop",
-    "pan-am-clipper": "crop",
+    "03-pan-am-clipper": "crop",
     "p51-mustang": "crop",
-    "x15-launch": "crop",
+    "04-x15-launch": "crop",
     "f86-sabre": "crop",
-    "f100-super-sabre": "crop",
     "apollo-capsule": "contain",
     "gemini-capsule": "crop",
+    "05-gemini-7-rendezvous": ("crop", 0.82),
+    # original is saved rotated 90 degrees clockwise from the NASA frame
+    "06-apollo-15-lunar-orbit": ("crop", 0.25),
+    "07-apollo-16-moon-salute": ("crop", 0.2),
     "moon-landing": "contain",
 }
 

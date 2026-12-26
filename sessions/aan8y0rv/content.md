@@ -1,4 +1,4 @@
-# Session 6: Topic TBD
+# Session 5: Topic TBD
 
 ---
 

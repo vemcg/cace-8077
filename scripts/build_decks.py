@@ -55,14 +55,13 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 SESSIONS_DIR = os.path.join(ROOT, "sessions")
 
 SESSION_BACKGROUNDS = {
-    1: "wright-flyer.jpg",
-    2: "spirit-of-st-louis.jpg",
-    3: "pan-am-clipper.jpg",
-    4: "x15-launch.jpg",
-    5: "f100-super-sabre.jpg",
-    6: "apollo-capsule.jpg",
-    7: "gemini-capsule.jpg",
-    8: "moon-landing.jpg",
+    1: "01-wright-flyer.jpg",
+    2: "02-spirit-of-st-louis.jpg",
+    3: "03-pan-am-clipper.jpg",
+    4: "04-x15-launch.jpg",
+    5: "05-gemini-7-rendezvous.jpg",
+    6: "06-apollo-15-lunar-orbit.jpg",
+    7: "07-apollo-16-moon-salute.jpg",
 }
 
 # Each session lives at sessions/<slug>/ instead of sessions/session-NN/, so a
@@ -78,10 +77,9 @@ SESSION_SLUGS = {
     2: "age-of-exploration",
     3: "far-horizons",
     4: "higher-faster",
-    5: "kfcv9ioc",
-    6: "aan8y0rv",
-    7: "jm9zuwep",
-    8: "wwovt9ym",
+    5: "aan8y0rv",
+    6: "jm9zuwep",
+    7: "wwovt9ym",
 }
 
 # The actual folder name under sessions/ for each session. Finalized sessions
@@ -97,10 +95,9 @@ SESSION_DIRS = {
     2: "02-age-of-exploration",
     3: "03-far-horizons",
     4: "04-higher-faster",
-    5: "kfcv9ioc",
-    6: "aan8y0rv",
-    7: "jm9zuwep",
-    8: "wwovt9ym",
+    5: "aan8y0rv",
+    6: "jm9zuwep",
+    7: "wwovt9ym",
 }
 
 # Per-session overlay color, tinting the photo behind the text as well as
@@ -114,7 +111,7 @@ SESSION_OVERLAYS = {
     4: "rgba(205, 213, 224, 0.7)",  # cool steel-blue, matches the high-altitude drama
 }
 
-COURSE_TITLE = "Vibe Coding: Create Apps and Games with AI (8077)"
+COURSE_TITLE = "What Will You Create Using AI? (8077)"
 PRESENTER_NAME = "Vern McGeorge"
 PRESENTER_EMAIL = "VernMcGeorge@gmail.com"
 PRESENTER_PHONE = "408-256-1849"
