@@ -24,8 +24,8 @@ assets/
     03-pan-am-clipper.jpg
     04-x15-launch.jpg
     05-gemini-7-rendezvous.jpg
-    06-apollo-15-lunar-orbit.jpg
-    07-apollo-16-moon-salute.jpg
+    06-apollo-16-moon-salute.jpg
+    07-blue-angels-diamond.jpg
     originals/           # untouched source downloads (gitignored, kept locally for reprocessing)
 sessions/
   01-first-flight/      # session 1 — "NN-" prefix so the folder list sorts in session order
@@ -34,10 +34,11 @@ sessions/
   02-age-of-exploration/  # session 2
   03-far-horizons/         # session 3
   04-higher-faster/        # session 4
+  07-show-and-tell/        # session 7
   first-flight/          # generated redirect stub — sessions/first-flight/ -> ../01-first-flight/
   age-of-exploration/    # (one stub per finalized session, so the clean URL keeps working)
   ...
-  aan8y0rv/             # sessions 5-7: still random placeholder slugs (no number), see SESSION_DIRS below
+  aan8y0rv/             # sessions 5-6: still random placeholder slugs (no number), see SESSION_DIRS below
   _template/         # content.md stub to copy for a new session
 scripts/
   build_decks.py            # content.md -> index.html for all 7 sessions, plus the local master index
@@ -100,7 +101,7 @@ The title slide (course title, your name/email/phone/note, background image) is 
 
 ## Background images
 
-Each session has one background image, used on all of its slides — no mixing within a session. The 7 sessions are the 7 photos, in order, tracing the progression of flight from first hop to walking on the Moon:
+Each session has one background image, used on all of its slides — no mixing within a session. The 7 sessions are the 7 photos, in order, tracing the progression of flight from first hop to walking on the Moon, then a precision formation finale:
 
 | Session | Image | Subject | Wash | Credit |
 |---|---|---|---|---|
@@ -109,10 +110,10 @@ Each session has one background image, used on all of its slides — no mixing w
 | 3 | `03-pan-am-clipper.jpg` | Boeing 314 Clipper flying boat, low over open water | teal | Boeing Aircraft Co., c. 1941, via Library of Congress Prints and Photographs Division (digital ID cph.3b37576). Public domain in the US. |
 | 4 | `04-x15-launch.jpg` | North American X-15 released from its B-52 mothership | steel-blue | NASA Dryden Flight Research Center, 1959 (catalog E-4942). Public domain (NASA work). |
 | 5 | `05-gemini-7-rendezvous.jpg` | Gemini 7 in orbit, photographed from Gemini 6 during their rendezvous, Dec 15 1965 | natural color | NASA, Photo ID S65-63220. Public domain. |
-| 6 | `06-apollo-15-lunar-orbit.jpg` | Apollo 15 Command and Service Module over the Moon, photographed from the Lunar Module, 1971 (frame rotated 90&deg;) | natural color | NASA, Photo ID AS15-88-11963. Public domain. |
-| 7 | `07-apollo-16-moon-salute.jpg` | John Young jumping as he salutes the flag at the Descartes landing site, with the Lunar Module and rover, Apollo 16, Apr 21 1972 | natural color | Photo by Charles Duke, NASA Photo ID AS16-113-18339. Public domain. |
+| 6 | `06-apollo-16-moon-salute.jpg` | John Young jumping as he salutes the flag at the Descartes landing site, with the Lunar Module and rover, Apollo 16, Apr 21 1972 | natural color | Photo by Charles Duke, NASA Photo ID AS16-113-18339. Public domain. |
+| 7 | `07-blue-angels-diamond.jpg` | Blue Angels F/A-18A Hornets in the four-ship diamond, Arctic Thunder Air Show, Elmendorf AFB, Alaska, Jun 27 2004 | natural color | U.S. Navy photo by Photographer's Mate 2nd Class Ryan J. Courtade, ID 040627-N-7559C-002. Public domain. |
 
-All are real photographs, sourced from Wikimedia Commons and the NASA Image and Video Library (originating from the Library of Congress, U.S. Air Force, and NASA). Except for the Spirit of St. Louis photo, whose source is not recorded, they are public domain (either U.S. government works, or otherwise confirmed public domain in the US, like the Library of Congress-held Clipper photo).
+All are real photographs, sourced from Wikimedia Commons and the NASA Image and Video Library (originating from the Library of Congress, U.S. Air Force, U.S. Navy, and NASA). Except for the Spirit of St. Louis photo, whose source is not recorded, they are public domain (either U.S. government works, or otherwise confirmed public domain in the US, like the Library of Congress-held Clipper photo).
 
 Each photo has been cropped to 1600&times;900. The script leaves them in natural color; slide text stays readable because of the tinted overlay in `assets/css/style.css`, which `SESSION_OVERLAYS` in `scripts/build_decks.py` can override per session.
 

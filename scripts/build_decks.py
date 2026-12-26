@@ -60,8 +60,8 @@ SESSION_BACKGROUNDS = {
     3: "03-pan-am-clipper.jpg",
     4: "04-x15-launch.jpg",
     5: "05-gemini-7-rendezvous.jpg",
-    6: "06-apollo-15-lunar-orbit.jpg",
-    7: "07-apollo-16-moon-salute.jpg",
+    6: "06-apollo-16-moon-salute.jpg",
+    7: "07-blue-angels-diamond.jpg",
 }
 
 # Each session lives at sessions/<slug>/ instead of sessions/session-NN/, so a
@@ -79,7 +79,7 @@ SESSION_SLUGS = {
     4: "higher-faster",
     5: "aan8y0rv",
     6: "jm9zuwep",
-    7: "wwovt9ym",
+    7: "show-and-tell",
 }
 
 # The actual folder name under sessions/ for each session. Finalized sessions
@@ -97,7 +97,7 @@ SESSION_DIRS = {
     4: "04-higher-faster",
     5: "aan8y0rv",
     6: "jm9zuwep",
-    7: "wwovt9ym",
+    7: "07-show-and-tell",
 }
 
 # Per-session overlay color, tinting the photo behind the text as well as

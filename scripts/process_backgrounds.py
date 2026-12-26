@@ -39,8 +39,9 @@ IMAGES = {
     "gemini-capsule": "crop",
     "05-gemini-7-rendezvous": ("crop", 0.82),
     # original is saved rotated 90 degrees clockwise from the NASA frame
-    "06-apollo-15-lunar-orbit": ("crop", 0.25),
-    "07-apollo-16-moon-salute": ("crop", 0.2),
+    "apollo-15-lunar-orbit": ("crop", 0.25),
+    "06-apollo-16-moon-salute": ("crop", 0.2),
+    "07-blue-angels-diamond": ("crop", 0.41),
     "moon-landing": "contain",
 }
 
